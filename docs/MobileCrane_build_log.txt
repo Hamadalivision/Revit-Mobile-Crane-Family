@@ -1,0 +1,91 @@
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_Wheel.rfa solids: 23
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_Jack.rfa solids: 10
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_Outrigger.rfa solids: 3
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_BoomHead.rfa solids: 17
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_HookBlock.rfa solids: 19
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_LuffCylinder.rfa solids: 4
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_Boom.rfa solids: 19
+saved nested D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\nested\EZMC_Superstructure.rfa solids: 53
+  build: planes+carrier done
+  build: wheels done
+  build: outriggers done
+  build: superstructure placed
+  flex BoomAngle -> 30.0 : superstructure zmax 26.771 -> 18.884 (expected 18.884) OK
+  flex BoomAngle -> 75.0 : superstructure zmax 26.771 -> 32.606 (expected 32.606) OK
+  flex BoomAngle -> 82.0 : superstructure zmax 26.771 -> 33.286 (expected 33.286) OK
+  flex BoomAngle -> 95.0 : superstructure zmax 26.771 -> 33.286 (expected 33.286) OK
+  flex BoomExtension -> 48.6 : superstructure zmax 26.771 -> 49.753 (expected 49.753) OK
+  flex BoomExtension -> 0.0 : mat:EZMC_Hook zmax 6.95 -> 6.95 (expected 6.950) OK
+  flex BoomExtension -> 60.0 : superstructure zmax 26.771 -> 49.753 (expected 49.753) OK
+  flex UniformTelescoping -> 0 : superstructure zmax 26.771 -> 26.771 (expected 26.771) OK
+  flex Tele3Ext -> 8.1 : superstructure zmax 26.771 -> 26.771 (expected 26.771) OK
+  flex HookHeight -> 12.0 : mat:EZMC_Hook zmax 6.95 -> 10.95 (expected 10.950) OK
+  flex HookHeight -> 40.0 : mat:EZMC_Hook zmax 6.95 -> 24.33 (expected 24.330) OK
+  flex HookHeight -> 0.5 : mat:EZMC_Hook zmax 6.95 -> 0.95 (expected 0.950) OK
+  flex HookHeight -> 12.0 : mat:EZMC_Hook xcen 17.276 -> 17.276 (expected 17.276) OK
+  flex SlewAngle -> 90.0 : mat:EZMC_Hook ycen 0.0 -> 17.276 (expected 17.276) OK
+  flex SlewAngle -> 90.0 : mat:EZMC_Hook xcen 17.276 -> 0.0 (expected 0.000) OK
+  flex SlewAngle -> 180.0 : mat:EZMC_Hook xcen 17.276 -> -17.276 (expected -17.276) OK
+  flex SlewAngle -> 270.0 : mat:EZMC_Hook ycen 0.0 -> -17.276 (expected -17.276) OK
+  flex SlewAngle -> -45.0 : mat:EZMC_Hook ycen 0.0 -> -12.216 (expected -12.216) OK
+  flex SlewAngle -> 137.0 : wheel_L1 xmin 5.1 -> 5.1 (expected 5.100) OK
+  flex SlewAngle -> 137.0 : outrigger_FL ymax 3.9 -> 3.9 (expected 3.900) OK
+  flex SlewAngle -> 180.0 : superstructure xmax 17.656 -> 4.71 (expected 4.710) OK
+  flex BoomExtension -> 40.0 : wheel_R4 xmin -1.91 -> -1.91 (expected -1.910) OK
+  flex BoomAngle -> 10.0 : wheel_R4 zmax 1.48 -> 1.48 (expected 1.480) OK
+  flex BallastFitted -> 0 : superstructure xmin -4.71 -> -3.77 (expected -3.770) OK
+  flex BallastTailRadius -> 5.2 : superstructure xmin -4.71 -> -5.2 (expected -5.200) OK
+  flex BallastFitted -> 0 : mat:EZMC_Counterweight_Grey xmin -4.71 -> -3.77 (expected -3.770) OK
+  flex AxleSpacing12 -> 2.6 : wheel_L1 xmin 5.1 -> 5.22 (expected 5.220) OK
+  flex AxleSpacing34 -> 1.9 : wheel_R4 xmin -1.91 -> -2.14 (expected -2.140) OK
+  flex Axle3X -> 0.7 : wheel_L3 xmin -0.24 -> -0.04 (expected -0.040) OK
+  flex TyreDiameter -> 1.4 : wheel_L2 zmax 1.48 -> 1.4 (expected 1.400) OK
+  flex TyreDiameter -> 1.4 : deck zmax 1.8 -> 1.72 (expected 1.720) OK
+  flex TyreWidth -> 0.5 : wheel_L2 ymax 1.298 -> 1.325 (expected 1.325) OK
+  flex TrackWidth -> 2.2 : wheel_L2 ymax 1.298 -> 1.348 (expected 1.347) OK
+  flex CarrierWidth -> 2.7 : deck ymax 1.275 -> 1.35 (expected 1.350) OK
+  flex CarrierCabHeight -> 3.2 : carrier_cab zmax 3.05 -> 3.2 (expected 3.200) OK
+  flex FrontOverhang -> 2.5 : carrier_cab xmax 8.081 -> 8.34 (expected 8.340) OK
+  flex RearOverhang -> 2.5 : deck xmin -3.47 -> -3.67 (expected -3.670) OK
+  flex OutriggerReach -> 2.8 : outrigger_FL ymax 3.9 -> 3.05 (expected 3.050) OK
+  flex OutriggerReach -> 2.8 : outrigger_RR ymin -3.9 -> -3.05 (expected -3.050) OK
+  flex OutriggerReach -> 9.0 : outrigger_FR ymin -3.9 -> -3.9 (expected -3.900) OK
+  flex UniformOutriggers -> 0 : outrigger_RR ymin -3.9 -> -3.9 (expected -3.900) OK
+  flex OutriggerReachRR -> 2.4 : outrigger_RR ymin -3.9 -> -3.9 (expected -3.900) OK
+  flex OutriggersDeployed -> 0 : outrigger_FL ymax 3.9 -> 1.27 (expected 1.270) OK
+  flex OutriggersDeployed -> 0 : outrigger_RR ymin -3.9 -> -1.27 (expected -1.270) OK
+  flex OutriggersDeployed -> 0 : outrigger_FL zmin 0.0 -> 0.5 (expected 0.500) OK
+  flex OutriggerSupportHeight -> 0.3 : outrigger_RL zmin 0.0 -> 0.15 (expected 0.150) OK
+  flex PadSize -> 0.7 : outrigger_FL ymax 3.9 -> 4.0 (expected 4.000) OK
+  flex OutriggerFrontX -> 4.5 : outrigger_FL xmax 4.979 -> 4.75 (expected 4.750) OK
+  flex TailSwingRadius -> 4.0 : mat:EZMC_Counterweight_Grey xmin -4.71 -> -4.71 (expected -4.710) OK
+  flex PivotHeight -> 3.8 : superstructure zmax 26.771 -> 27.051 (expected 27.051) OK
+  flex PivotOffset -> 2.4 : mat:EZMC_Hook xcen 17.276 -> 16.901 (expected 16.901) OK
+  flex SuperstructureWidth -> 2.7 : mat:EZMC_Counterweight_Grey ymax 1.25 -> 1.35 (expected 1.350) OK
+  flex BoomAngle -> 30.0 : reach_ring xmax 17.276 -> 23.866 (expected 23.866) OK
+  flex BallastFitted -> 0 : tail_disc xmax 4.71 -> 3.77 (expected 3.770) OK
+  state transport: superstructure zmax = 4.0 (expected 4.000) OK
+  state transport: mat:EZMC_Hook xcen = 9.17 (expected 9.170) OK
+  state transport: superstructure xmin = -3.77 (expected -3.770) OK
+  state transport: outrigger_FL ymax = 1.27 (expected 1.270) OK
+  state transport: outrigger_RL ymax = 1.27 (expected 1.270) OK
+  state transport: deck ymax = 1.275 (expected 1.275) OK
+  state transport: clash check over 383 solids: 0 intersections
+  state full_reach_side: mat:EZMC_Hook ycen = 49.847 (expected 49.847) OK
+  state full_reach_side: mat:EZMC_Hook zmax = 3.95 (expected 3.950) OK
+  state full_reach_side: wheel_L1 xmin = 5.1 (expected 5.100) OK
+  state full_reach_side: clash check over 388 solids: 0 intersections
+  state steep_rear: superstructure zmax = 44.364 (expected 44.364) OK
+  state steep_rear: mat:EZMC_Hook xcen = -5.032 (expected -5.032) OK
+  state steep_rear: clash check over 388 solids: 0 intersections
+  state asym_outriggers: outrigger_FL ymax = 3.9 (expected 3.900) OK
+  state asym_outriggers: outrigger_FR ymin = -2.65 (expected -2.650) OK
+  state asym_outriggers: outrigger_RL ymax = 1.65 (expected 1.650) OK
+  state asym_outriggers: outrigger_RR ymin = -3.25 (expected -3.250) OK
+  state asym_outriggers: clash check over 388 solids: 0 intersections
+  state individual_telescopes: superstructure zmax = 27.632 (expected 27.632) OK
+  state individual_telescopes: clash check over 388 solids: 0 intersections
+  default state: clash check over 388 solids: 0 intersections
+  material check: 0 solids without an EZMC/EZ material []
+  flex summary: 70 checks, 0 failures
+saved D:\BIM TWIN RESEARCH\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\04_scenes\revit\families\EZ_MobileCrane.rfa elements: 63 failures: 0

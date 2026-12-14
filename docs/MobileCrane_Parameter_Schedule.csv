@@ -1,0 +1,162 @@
+name,group,type,kind,source,role,default,formula,associated_element_params,labelled_dimensions
+BallastFitted,Constraints,Yes/No,Instance,family,"user input, drives geometry",1,,1,0
+BoomAngle,Constraints,Angle,Instance,family,"user input, drives geometry",50.00 deg,,0,0
+BoomExtension,Constraints,Length,Instance,family,"user input, drives geometry",18.600 m,,0,0
+HookHeight,Constraints,Length,Instance,family,"user input, drives geometry",8.000 m,,1,0
+OutriggerReach,Constraints,Length,Instance,family,"user input, drives geometry",3.650 m,,0,0
+OutriggerReachFL,Constraints,Length,Instance,family,"user input, drives geometry",3.650 m,,0,0
+OutriggerReachFR,Constraints,Length,Instance,family,"user input, drives geometry",3.650 m,,0,0
+OutriggerReachRL,Constraints,Length,Instance,family,"user input, drives geometry",3.650 m,,0,0
+OutriggerReachRR,Constraints,Length,Instance,family,"user input, drives geometry",3.650 m,,0,0
+OutriggerSupportHeight,Constraints,Length,Instance,family,"user input, drives geometry",0.450 m,,0,0
+OutriggersDeployed,Constraints,Yes/No,Instance,family,"user input, drives geometry",1,,4,0
+SlewAngle,Constraints,Angle,Instance,family,"user input, drives geometry",0.00 deg,,0,0
+Tele1Ext,Constraints,Length,Instance,family,"user input, drives geometry",3.100 m,,0,0
+Tele2Ext,Constraints,Length,Instance,family,"user input, drives geometry",3.100 m,,0,0
+Tele3Ext,Constraints,Length,Instance,family,"user input, drives geometry",3.100 m,,0,0
+Tele4Ext,Constraints,Length,Instance,family,"user input, drives geometry",3.100 m,,0,0
+Tele5Ext,Constraints,Length,Instance,family,"user input, drives geometry",3.100 m,,0,0
+Tele6Ext,Constraints,Length,Instance,family,"user input, drives geometry",3.100 m,,0,0
+UniformOutriggers,Constraints,Yes/No,Instance,family,"user input, drives geometry",1,,0,0
+UniformTelescoping,Constraints,Yes/No,Instance,family,"user input, drives geometry",1,,0,0
+BoomAngleMax,Data,Angle,Instance,family,"user input, drives geometry",82.00 deg,,0,0
+Axle3X,Dimensions,Length,Instance,family,"user input, drives geometry",0.500 m,,0,1
+AxleSpacing12,Dimensions,Length,Instance,family,"user input, drives geometry",2.480 m,,0,0
+AxleSpacing23,Dimensions,Length,Instance,family,"user input, drives geometry",2.860 m,,0,0
+AxleSpacing34,Dimensions,Length,Instance,family,"user input, drives geometry",1.670 m,,0,0
+BallastTailRadius,Dimensions,Length,Instance,family,"user input, drives geometry",4.710 m,,1,0
+CarrierCabHeight,Dimensions,Length,Instance,family,"user input, drives geometry",3.050 m,,2,0
+CarrierWidth,Dimensions,Length,Instance,family,"user input, drives geometry",2.550 m,,0,0
+CounterweightLength,Dimensions,Length,Instance,family,"user input, drives geometry",0.900 m,,1,0
+FrontOverhang,Dimensions,Length,Instance,family,"user input, drives geometry",2.241 m,,0,0
+OutriggerFrontX,Dimensions,Length,Instance,family,"user input, drives geometry",4.729 m,,0,1
+OutriggerRearBack,Dimensions,Length,Instance,family,"user input, drives geometry",2.717 m,,0,1
+PadSize,Dimensions,Length,Instance,family,"user input, drives geometry",0.500 m,,4,0
+PadThickness,Dimensions,Length,Instance,family,"user input, drives geometry",0.100 m,,4,0
+PivotHeight,Dimensions,Length,Instance,family,"user input, drives geometry",3.520 m,,1,0
+PivotOffset,Dimensions,Length,Instance,family,"user input, drives geometry",2.025 m,,1,0
+RearOverhang,Dimensions,Length,Instance,family,"user input, drives geometry",2.300 m,,0,0
+SlewRingTop,Dimensions,Length,Instance,family,"user input, drives geometry",2.050 m,,1,0
+SuperstructureWidth,Dimensions,Length,Instance,family,"user input, drives geometry",2.500 m,,1,0
+TailSwingRadius,Dimensions,Length,Instance,family,"user input, drives geometry",3.770 m,,1,0
+TrackWidth,Dimensions,Length,Instance,family,"user input, drives geometry",2.100 m,,0,0
+TyreDiameter,Dimensions,Length,Instance,family,"user input, drives geometry",1.480 m,,8,0
+TyreWidth,Dimensions,Length,Instance,family,"user input, drives geometry",0.445 m,,8,0
+UpperCabLength,Dimensions,Length,Instance,family,"user input, drives geometry",1.950 m,,1,0
+CableMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Steel_Cable,,1,0
+ChassisMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Chassis_DarkGrey,,24,0
+CounterweightMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Counterweight_Grey,,1,0
+CylinderRodMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Cylinder_Chrome,,5,0
+GlassMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Glass,,4,0
+HookMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Hook,,1,0
+LadderHandrailMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Ladder_Handrail,,17,0
+PaintMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Yellow_Paint,,9,0
+RimMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Rim_Grey,,9,0
+StabilizerMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Stabilizer,,4,0
+TyreMaterial,Materials and Finishes,Material,Instance,family,material (editable),EZMC_Tyre_Black,,8,0
+BoomAngleEff,Constraints,Angle,Instance,family,"derived by formula, drives geometry",50.00 deg,"if(BoomAngle > BoomAngleMax, BoomAngleMax, if(BoomAngle < Angle0, Angle0, BoomAngle))",1,0
+SlewDim,Constraints,Angle,Instance,family,"derived by formula, drives geometry",0.00 deg,"if(SlewAngle > Angle180, SlewAngle - Angle360, if(SlewAngle < Angle0 - Angle180, SlewAngle + Angle360, SlewAngle))",0,1
+BoomTotalLength,Data,Length,Instance,family,"derived by formula, drives geometry",30.000 m,11400 mm + SumExt,0,0
+EZ_MaxReach,Data,Length,Instance,shared,"derived by formula, drives geometry",17.276 m,HookRadius,0,1
+EZ_TailSwingRadius,Data,Length,Instance,shared,"derived by formula, drives geometry",4.710 m,"if(BallastFitted, BallastTailRadius, TailSwingRadius)",0,1
+HookRadius,Data,Length,Instance,family,"derived by formula, drives geometry",17.276 m,"if(TipDXh - PivotOffset < 1000 mm, 1000 mm, TipDXh - PivotOffset)",0,0
+Axle1A,Dimensions,Length,Instance,family,"derived by formula, drives geometry",5.750 m,Axle1X - 90 mm,0,1
+Axle1B,Dimensions,Length,Instance,family,"derived by formula, drives geometry",5.930 m,Axle1X + 90 mm,0,1
+Axle1X,Dimensions,Length,Instance,family,"derived by formula, drives geometry",5.840 m,Axle2X + AxleSpacing12,0,1
+Axle2A,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.270 m,Axle2X - 90 mm,0,1
+Axle2B,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.450 m,Axle2X + 90 mm,0,1
+Axle2X,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.360 m,Axle3X + AxleSpacing23,0,1
+Axle3A,Dimensions,Length,Instance,family,"derived by formula, drives geometry",0.410 m,Axle3X - 90 mm,0,1
+Axle3B,Dimensions,Length,Instance,family,"derived by formula, drives geometry",0.590 m,Axle3X + 90 mm,0,1
+Axle4A,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.080 m,Axle4Back - 90 mm,0,1
+Axle4B,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.260 m,Axle4Back + 90 mm,0,1
+Axle4Back,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.170 m,AxleSpacing34 - Axle3X,0,1
+AxleBot,Dimensions,Length,Instance,family,"derived by formula, drives geometry",0.650 m,TyreR - 90 mm,4,0
+AxleTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",0.830 m,TyreR + 90 mm,4,0
+BeaconTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.170 m,CarrierCabHeight + 120 mm,1,0
+BeaconX0,Dimensions,Length,Instance,family,"derived by formula, drives geometry",6.930 m,CabRearX + 300 mm,0,1
+BeaconX1,Dimensions,Length,Instance,family,"derived by formula, drives geometry",7.130 m,CabRearX + 500 mm,0,1
+BodyHalf,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.275 m,CarrierWidth / 2,0,2
+BodyHalfG,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.295 m,BodyHalf + 20 mm,0,2
+BodyHalfIn,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.155 m,BodyHalf - 120 mm,0,2
+BodyHalfStep,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.025 m,BodyHalf - 250 mm,0,2
+BumperX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.201 m,CabFrontX + 120 mm,0,1
+CabFrontX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.081 m,Axle1X + FrontOverhang,0,1
+CabGlassTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",2.930 m,CarrierCabHeight - 120 mm,1,0
+CabGlassX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.093 m,CabFrontX + 12 mm,0,1
+CabRearX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",6.630 m,Axle1X + TyreR + 50 mm,0,1
+CabWinBack,Dimensions,Length,Instance,family,"derived by formula, drives geometry",6.780 m,CabRearX + 150 mm,0,1
+CabWinFront,Dimensions,Length,Instance,family,"derived by formula, drives geometry",7.961 m,CabFrontX - 120 mm,0,1
+CabWinTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",2.900 m,CarrierCabHeight - 150 mm,2,0
+DeckBottom,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.520 m,TyreDiameter + 40 mm,2,0
+DeckTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.800 m,DeckBottom + 280 mm,9,0
+EZ_MaxReach_Inner,Dimensions,Length,Instance,family,"derived by formula, drives geometry",16.876 m,EZ_MaxReach - 400 mm,0,1
+EngineBack,Dimensions,Length,Instance,family,"derived by formula, drives geometry",2.170 m,RearX - 1300 mm,0,1
+EngineTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",2.000 m,DeckTop + 200 mm,1,0
+GrilleX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.101 m,CabFrontX + 20 mm,0,1
+HeadlightX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.121 m,CabFrontX + 40 mm,0,1
+MirrorArmX0,Dimensions,Length,Instance,family,"derived by formula, drives geometry",7.781 m,CabFrontX - 300 mm,0,1
+MirrorArmX1,Dimensions,Length,Instance,family,"derived by formula, drives geometry",7.831 m,CabFrontX - 250 mm,0,1
+MirrorIn,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.475 m,BodyHalf + 200 mm,0,2
+MirrorOut,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.545 m,BodyHalf + 270 mm,0,2
+MirrorX0,Dimensions,Length,Instance,family,"derived by formula, drives geometry",7.771 m,CabFrontX - 310 mm,0,1
+ReachFLEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.650 m,"if(OutriggersDeployed, if(UniformOutriggers, if(OutriggerReach > 3650 mm, 3650 mm, if(OutriggerReach < 1400 mm, 1400 mm, OutriggerReach)), if(OutriggerReachFL > 3650 mm, 3650 mm, if(OutriggerReachFL < 1400 mm, 1400 mm, OutriggerReachFL))), 1140 mm)",1,0
+ReachFREff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.650 m,"if(OutriggersDeployed, if(UniformOutriggers, if(OutriggerReach > 3650 mm, 3650 mm, if(OutriggerReach < 1400 mm, 1400 mm, OutriggerReach)), if(OutriggerReachFR > 3650 mm, 3650 mm, if(OutriggerReachFR < 1400 mm, 1400 mm, OutriggerReachFR))), 1140 mm)",1,0
+ReachRLEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.650 m,"if(OutriggersDeployed, if(UniformOutriggers, if(OutriggerReach > 3650 mm, 3650 mm, if(OutriggerReach < 1400 mm, 1400 mm, OutriggerReach)), if(OutriggerReachRL > 3650 mm, 3650 mm, if(OutriggerReachRL < 1400 mm, 1400 mm, OutriggerReachRL))), 1140 mm)",1,0
+ReachRREff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.650 m,"if(OutriggersDeployed, if(UniformOutriggers, if(OutriggerReach > 3650 mm, 3650 mm, if(OutriggerReach < 1400 mm, 1400 mm, OutriggerReach)), if(OutriggerReachRR > 3650 mm, 3650 mm, if(OutriggerReachRR < 1400 mm, 1400 mm, OutriggerReachRR))), 1140 mm)",1,0
+RearBumperIn,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.370 m,RearX - 100 mm,0,1
+RearX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.470 m,Axle4Back + RearOverhang,0,1
+SideBoxX1,Dimensions,Length,Instance,family,"derived by formula, drives geometry",2.550 m,"if(Axle2X - TyreR - 70 mm > 2250 mm, Axle2X - TyreR - 70 mm, 2250 mm)",0,1
+StepX0,Dimensions,Length,Instance,family,"derived by formula, drives geometry",6.730 m,CabRearX + 100 mm,0,1
+StepX1,Dimensions,Length,Instance,family,"derived by formula, drives geometry",7.230 m,CabRearX + 600 mm,0,1
+SumExt,Dimensions,Length,Instance,family,"derived by formula, drives geometry",18.600 m,Tele1ExtEff + Tele2ExtEff + Tele3ExtEff + Tele4ExtEff + Tele5ExtEff + Tele6ExtEff,0,0
+SupportHeightEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",0.450 m,"if(OutriggersDeployed, OutriggerSupportHeight, 50 mm)",4,0
+TailLightX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.500 m,RearX + 30 mm,0,1
+Tele1ExtEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.100 m,"if(UniformTelescoping, if(BoomExtension > 48600 mm, 8100 mm, if(BoomExtension < 0 mm, 0 mm, BoomExtension / 6)), if(Tele1Ext > 8100 mm, 8100 mm, if(Tele1Ext < 0 mm, 0 mm, Tele1Ext)))",1,0
+Tele2ExtEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.100 m,"if(UniformTelescoping, if(BoomExtension > 48600 mm, 8100 mm, if(BoomExtension < 0 mm, 0 mm, BoomExtension / 6)), if(Tele2Ext > 8100 mm, 8100 mm, if(Tele2Ext < 0 mm, 0 mm, Tele2Ext)))",1,0
+Tele3ExtEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.100 m,"if(UniformTelescoping, if(BoomExtension > 48600 mm, 8100 mm, if(BoomExtension < 0 mm, 0 mm, BoomExtension / 6)), if(Tele3Ext > 8100 mm, 8100 mm, if(Tele3Ext < 0 mm, 0 mm, Tele3Ext)))",1,0
+Tele4ExtEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.100 m,"if(UniformTelescoping, if(BoomExtension > 48600 mm, 8100 mm, if(BoomExtension < 0 mm, 0 mm, BoomExtension / 6)), if(Tele4Ext > 8100 mm, 8100 mm, if(Tele4Ext < 0 mm, 0 mm, Tele4Ext)))",1,0
+Tele5ExtEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.100 m,"if(UniformTelescoping, if(BoomExtension > 48600 mm, 8100 mm, if(BoomExtension < 0 mm, 0 mm, BoomExtension / 6)), if(Tele5Ext > 8100 mm, 8100 mm, if(Tele5Ext < 0 mm, 0 mm, Tele5Ext)))",1,0
+Tele6ExtEff,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.100 m,"if(UniformTelescoping, if(BoomExtension > 48600 mm, 8100 mm, if(BoomExtension < 0 mm, 0 mm, BoomExtension / 6)), if(Tele6Ext > 8100 mm, 8100 mm, if(Tele6Ext < 0 mm, 0 mm, Tele6Ext)))",1,0
+TipDXh,Dimensions,Length,Instance,family,"derived by formula, drives geometry",19.301 m,(BoomTotalLength - 300 mm) * cos(BoomAngleEff) + 150 mm * sin(BoomAngleEff) + 95 mm,0,0
+TrackHalf,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.050 m,TrackWidth / 2,0,2
+TyreR,Dimensions,Length,Instance,family,"derived by formula, drives geometry",0.740 m,TyreDiameter / 2,0,1
+VisorX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.221 m,CabFrontX + 140 mm,0,1
+VisorZ0,Dimensions,Length,Instance,family,"derived by formula, drives geometry",2.950 m,CabGlassTop + 20 mm,1,0
+VisorZ1,Dimensions,Length,Instance,family,"derived by formula, drives geometry",3.000 m,CabGlassTop + 70 mm,1,0
+WalkTop,Dimensions,Length,Instance,family,"derived by formula, drives geometry",1.812 m,DeckTop + 12 mm,2,0
+WiperX,Dimensions,Length,Instance,family,"derived by formula, drives geometry",8.126 m,CabFrontX + 45 mm,0,1
+Angle0,Data,Angle,Instance,family,constant used in formulas,0.00 deg,,0,0
+Angle180,Data,Angle,Instance,family,constant used in formulas,180.00 deg,,0,0
+Angle360,Data,Angle,Instance,family,constant used in formulas,360.00 deg,,0,0
+ChassisLength,Data,Length,Instance,family,"derived by formula, reporting only",11.551 m,CabFrontX + RearX,0,0
+EZ_BoomLength,Data,Length,Instance,shared,"derived by formula, reporting only",30.000 m,BoomTotalLength,0,0
+EZ_MachineHeight,Data,Length,Instance,shared,"derived by formula, reporting only",4.000 m,PivotHeight + 480 mm,0,0
+EZ_MachineLength,Data,Length,Instance,shared,"derived by formula, reporting only",32.685 m,OverallLength,0,0
+EZ_MachineWidth,Data,Length,Instance,shared,"derived by formula, reporting only",2.550 m,CarrierWidth,0,0
+EZ_MaxHeight,Data,Length,Instance,shared,"derived by formula, reporting only",26.951 m,PivotHeight + BoomTotalLength * sin(BoomAngleEff) + 450 mm,0,0
+OverallLength,Data,Length,Instance,family,"derived by formula, reporting only",32.685 m,"if(BoomTotalLength - PivotOffset > CabFrontX + 120 mm, BoomTotalLength - PivotOffset, CabFrontX + 120 mm) + if(BallastFitted, BallastTailRadius, TailSwingRadius)",0,0
+Wheelbase,Data,Length,Instance,family,"derived by formula, reporting only",7.010 m,AxleSpacing12 + AxleSpacing23 + AxleSpacing34,0,0
+MirrorArm,Dimensions,Length,Instance,family,"derived by formula, reporting only",1.525 m,BodyHalf + 250 mm,0,0
+EZ_CabEyeHeight,Data,Length,Instance,shared,"EZ data (schedule/IFC), no geometry",3.450 m,,0,0
+EZ_HasAntiDropDevice,Data,Yes/No,Instance,shared,"EZ data (schedule/IFC), no geometry",0,,0,0
+EZ_TurningRadius,Data,Length,Instance,shared,"EZ data (schedule/IFC), no geometry",0.000 m,,0,0
+EZ_AssignedTo,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry",,,0,0
+EZ_Class,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry",equipment,,0,0
+EZ_EquipmentType,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry",mobile_crane,,0,0
+EZ_ID,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry",,,0,0
+EZ_MakeModel,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry","Generic 4-axle all-terrain mobile crane, 90 t class, 6-section telescopic boom",,0,0
+EZ_Role,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry",,,0,0
+EZ_SourceRef,Identity Data,Text,Instance,shared,"EZ data (schedule/IFC), no geometry",,,0,0
+Default Elevation,Constraints,Length,Type,builtin,Revit built-in,0.000 m,,0,0
+Export Type to IFC As,IFC Parameters,Text,Type,builtin,Revit built-in,,,0,0
+Type IFC Predefined Type,IFC Parameters,Text,Type,builtin,Revit built-in,,,0,0
+Assembly Code,Identity Data,Text,Type,builtin,Revit built-in,,,0,0
+Cost,Identity Data,Currency,Type,builtin,Revit built-in,,,0,0
+Description,Identity Data,Text,Type,builtin,Revit built-in,,,0,0
+Keynote,Identity Data,Text,Type,builtin,Revit built-in,,,0,0
+Manufacturer,Identity Data,Text,Type,builtin,Revit built-in,,,0,0
+Model,Identity Data,Text,Type,builtin,Revit built-in,,,0,0
+Type Comments,Identity Data,Text,Type,builtin,Revit built-in,,,0,0
+Type Image,Identity Data,Image,Type,builtin,Revit built-in,,,0,0
+URL,Identity Data,URL,Type,builtin,Revit built-in,,,0,0

@@ -1,0 +1,753 @@
+{
+ "steps": [
+  {
+   "step": 1,
+   "title": "Chassis frame, axles and bumpers",
+   "sub": "Main frame, 4 axle beams, rear bumper and tail lights",
+   "units": [
+    [
+     "P000",
+     "P036",
+     "P043",
+     "P044",
+     "P045",
+     "P046",
+     "P041",
+     "P042"
+    ]
+   ],
+   "start": 91,
+   "end": 150,
+   "unit_start": [
+    91
+   ]
+  },
+  {
+   "step": 2,
+   "title": "Wheels and tyres",
+   "sub": "8 x EZMC_Wheel nested family: tyre, rim, disc, hub and 16 wheel nuts each",
+   "units": [
+    [
+     "P048",
+     "P049",
+     "P050",
+     "P051",
+     "P052",
+     "P053",
+     "P054",
+     "P055",
+     "P056",
+     "P057",
+     "P058",
+     "P059",
+     "P060",
+     "P061",
+     "P062",
+     "P063",
+     "P064",
+     "P065",
+     "P066",
+     "P067",
+     "P068",
+     "P069",
+     "P070"
+    ],
+    [
+     "P071",
+     "P072",
+     "P073",
+     "P074",
+     "P075",
+     "P076",
+     "P077",
+     "P078",
+     "P079",
+     "P080",
+     "P081",
+     "P082",
+     "P083",
+     "P084",
+     "P085",
+     "P086",
+     "P087",
+     "P088",
+     "P089",
+     "P090",
+     "P091",
+     "P092",
+     "P093"
+    ],
+    [
+     "P094",
+     "P095",
+     "P096",
+     "P097",
+     "P098",
+     "P099",
+     "P100",
+     "P101",
+     "P102",
+     "P103",
+     "P104",
+     "P105",
+     "P106",
+     "P107",
+     "P108",
+     "P109",
+     "P110",
+     "P111",
+     "P112",
+     "P113",
+     "P114",
+     "P115",
+     "P116"
+    ],
+    [
+     "P117",
+     "P118",
+     "P119",
+     "P120",
+     "P121",
+     "P122",
+     "P123",
+     "P124",
+     "P125",
+     "P126",
+     "P127",
+     "P128",
+     "P129",
+     "P130",
+     "P131",
+     "P132",
+     "P133",
+     "P134",
+     "P135",
+     "P136",
+     "P137",
+     "P138",
+     "P139"
+    ],
+    [
+     "P140",
+     "P141",
+     "P142",
+     "P143",
+     "P144",
+     "P145",
+     "P146",
+     "P147",
+     "P148",
+     "P149",
+     "P150",
+     "P151",
+     "P152",
+     "P153",
+     "P154",
+     "P155",
+     "P156",
+     "P157",
+     "P158",
+     "P159",
+     "P160",
+     "P161",
+     "P162"
+    ],
+    [
+     "P163",
+     "P164",
+     "P165",
+     "P166",
+     "P167",
+     "P168",
+     "P169",
+     "P170",
+     "P171",
+     "P172",
+     "P173",
+     "P174",
+     "P175",
+     "P176",
+     "P177",
+     "P178",
+     "P179",
+     "P180",
+     "P181",
+     "P182",
+     "P183",
+     "P184",
+     "P185"
+    ],
+    [
+     "P186",
+     "P187",
+     "P188",
+     "P189",
+     "P190",
+     "P191",
+     "P192",
+     "P193",
+     "P194",
+     "P195",
+     "P196",
+     "P197",
+     "P198",
+     "P199",
+     "P200",
+     "P201",
+     "P202",
+     "P203",
+     "P204",
+     "P205",
+     "P206",
+     "P207",
+     "P208"
+    ],
+    [
+     "P209",
+     "P210",
+     "P211",
+     "P212",
+     "P213",
+     "P214",
+     "P215",
+     "P216",
+     "P217",
+     "P218",
+     "P219",
+     "P220",
+     "P221",
+     "P222",
+     "P223",
+     "P224",
+     "P225",
+     "P226",
+     "P227",
+     "P228",
+     "P229",
+     "P230",
+     "P231"
+    ]
+   ],
+   "start": 151,
+   "end": 216,
+   "unit_start": [
+    151,
+    155,
+    159,
+    163,
+    167,
+    171,
+    175,
+    179
+   ]
+  },
+  {
+   "step": 3,
+   "title": "Deck, walkways and slewing ring",
+   "sub": "Chassis deck, rear cover, side walkways and slewing ring",
+   "units": [
+    [
+     "P001"
+    ],
+    [
+     "P002"
+    ],
+    [
+     "P037",
+     "P038"
+    ],
+    [
+     "P047"
+    ]
+   ],
+   "start": 217,
+   "end": 276,
+   "unit_start": [
+    217,
+    224,
+    232,
+    239
+   ]
+  },
+  {
+   "step": 4,
+   "title": "Carrier cab and front body",
+   "sub": "Shaped cab, sloped windscreen, front body, grille, bumper, mirrors and lights",
+   "units": [
+    [
+     "P007"
+    ],
+    [
+     "P008"
+    ],
+    [
+     "P003"
+    ],
+    [
+     "P004"
+    ],
+    [
+     "P005"
+    ],
+    [
+     "P006"
+    ],
+    [
+     "P035"
+    ],
+    [
+     "P013"
+    ],
+    [
+     "P009",
+     "P010",
+     "P011",
+     "P012"
+    ],
+    [
+     "P014",
+     "P015"
+    ],
+    [
+     "P024",
+     "P025"
+    ],
+    [
+     "P016",
+     "P017"
+    ],
+    [
+     "P026",
+     "P027"
+    ],
+    [
+     "P034"
+    ]
+   ],
+   "start": 277,
+   "end": 354,
+   "unit_start": [
+    277,
+    280,
+    283,
+    286,
+    289,
+    292,
+    295,
+    299,
+    302,
+    305,
+    308,
+    311,
+    314,
+    317
+   ]
+  },
+  {
+   "step": 5,
+   "title": "Ladders, storage box and fuel tank",
+   "sub": "Access ladders on both sides, storage box and fuel tank",
+   "units": [
+    [
+     "P018",
+     "P019",
+     "P020",
+     "P021",
+     "P022",
+     "P023"
+    ],
+    [
+     "P028",
+     "P029",
+     "P030",
+     "P031",
+     "P032",
+     "P033"
+    ],
+    [
+     "P039"
+    ],
+    [
+     "P040"
+    ]
+   ],
+   "start": 355,
+   "end": 414,
+   "unit_start": [
+    355,
+    362,
+    370,
+    377
+   ]
+  },
+  {
+   "step": 6,
+   "title": "Outriggers and jacks",
+   "sub": "4 x EZMC_Outrigger with nested EZMC_Jack: beam, striped jack and square pad",
+   "units": [
+    [
+     "P232",
+     "P233",
+     "P234",
+     "P235",
+     "P236",
+     "P237",
+     "P238",
+     "P239",
+     "P240",
+     "P241",
+     "P242",
+     "P243"
+    ],
+    [
+     "P244",
+     "P245",
+     "P246",
+     "P247",
+     "P248",
+     "P249",
+     "P250",
+     "P251",
+     "P252",
+     "P253",
+     "P254",
+     "P255"
+    ],
+    [
+     "P256",
+     "P257",
+     "P258",
+     "P259",
+     "P260",
+     "P261",
+     "P262",
+     "P263",
+     "P264",
+     "P265",
+     "P266",
+     "P267"
+    ],
+    [
+     "P268",
+     "P269",
+     "P270",
+     "P271",
+     "P272",
+     "P273",
+     "P274",
+     "P275",
+     "P276",
+     "P277",
+     "P278",
+     "P279"
+    ]
+   ],
+   "start": 415,
+   "end": 486,
+   "unit_start": [
+    415,
+    426,
+    438,
+    449
+   ]
+  },
+  {
+   "step": 7,
+   "title": "Turntable and machinery house",
+   "sub": "Turntable, machinery house, louvres, boom foot, railing and winch",
+   "units": [
+    [
+     "P338"
+    ],
+    [
+     "P339"
+    ],
+    [
+     "P340"
+    ],
+    [
+     "P353",
+     "P354",
+     "P355",
+     "P356"
+    ],
+    [
+     "P367",
+     "P368",
+     "P369",
+     "P370",
+     "P371",
+     "P372",
+     "P373",
+     "P374"
+    ],
+    [
+     "P377",
+     "P378",
+     "P379",
+     "P380",
+     "P381",
+     "P382"
+    ],
+    [
+     "P383",
+     "P384",
+     "P385"
+    ]
+   ],
+   "start": 487,
+   "end": 552,
+   "unit_start": [
+    487,
+    492,
+    496,
+    501,
+    506,
+    510,
+    515
+   ]
+  },
+  {
+   "step": 8,
+   "title": "Counterweight",
+   "sub": "Counterweight slabs stacked bottom to top, ballast and warning bands",
+   "units": [
+    [
+     "P341"
+    ],
+    [
+     "P375"
+    ],
+    [
+     "P342"
+    ],
+    [
+     "P376"
+    ],
+    [
+     "P343"
+    ],
+    [
+     "P352"
+    ],
+    [
+     "P344",
+     "P345",
+     "P346",
+     "P347",
+     "P348",
+     "P349",
+     "P350",
+     "P351"
+    ]
+   ],
+   "start": 553,
+   "end": 612,
+   "unit_start": [
+    553,
+    557,
+    560,
+    564,
+    568,
+    571,
+    575
+   ]
+  },
+  {
+   "step": 9,
+   "title": "Operator cab",
+   "sub": "Angled operator cab with front, roof and side glass and guard bars",
+   "units": [
+    [
+     "P357",
+     "P358",
+     "P359",
+     "P360",
+     "P361",
+     "P362",
+     "P363",
+     "P364",
+     "P365",
+     "P366"
+    ]
+   ],
+   "start": 613,
+   "end": 672,
+   "unit_start": [
+    613
+   ]
+  },
+  {
+   "step": 10,
+   "title": "Boom base section",
+   "sub": "Oval base section, rear cap and luffing cylinder eye lugs",
+   "units": [
+    [
+     "P320",
+     "P321",
+     "P335",
+     "P336",
+     "P337"
+    ]
+   ],
+   "start": 673,
+   "end": 732,
+   "unit_start": [
+    673
+   ]
+  },
+  {
+   "step": 11,
+   "title": "Telescopic sections 1 to 6",
+   "sub": "6 hollow oval telescopes, each with its collar, inserted in order",
+   "units": [
+    [
+     "P322",
+     "P323"
+    ],
+    [
+     "P324",
+     "P325"
+    ],
+    [
+     "P326",
+     "P327"
+    ],
+    [
+     "P328",
+     "P329"
+    ],
+    [
+     "P330",
+     "P331"
+    ],
+    [
+     "P332",
+     "P333"
+    ]
+   ],
+   "start": 733,
+   "end": 828,
+   "unit_start": [
+    733,
+    745,
+    756,
+    768,
+    779,
+    791
+   ]
+  },
+  {
+   "step": 12,
+   "title": "Luffing cylinder",
+   "sub": "Barrel, chrome rod and eyes; length follows the boom angle",
+   "units": [
+    [
+     "P299",
+     "P300",
+     "P301",
+     "P302"
+    ]
+   ],
+   "start": 829,
+   "end": 888,
+   "unit_start": [
+    829
+   ]
+  },
+  {
+   "step": 13,
+   "title": "Boom head and sheaves",
+   "sub": "Head plates, 3 sheaves, sheave guard and warning bands",
+   "units": [
+    [
+     "P303",
+     "P304",
+     "P305",
+     "P306",
+     "P307",
+     "P308",
+     "P309",
+     "P310",
+     "P311",
+     "P312",
+     "P313",
+     "P314",
+     "P315",
+     "P316",
+     "P317",
+     "P318",
+     "P319"
+    ]
+   ],
+   "start": 889,
+   "end": 948,
+   "unit_start": [
+    889
+   ]
+  },
+  {
+   "step": 14,
+   "title": "Hoist rope and hook block",
+   "sub": "Hoist rope, rope falls and hook block with hook and latch",
+   "units": [
+    [
+     "P334"
+    ],
+    [
+     "P386",
+     "P387"
+    ],
+    [
+     "P280",
+     "P281",
+     "P282",
+     "P283",
+     "P284",
+     "P285",
+     "P286",
+     "P287",
+     "P288",
+     "P289",
+     "P290",
+     "P291",
+     "P292",
+     "P293",
+     "P294",
+     "P295",
+     "P296",
+     "P297",
+     "P298"
+    ]
+   ],
+   "start": 949,
+   "end": 1008,
+   "unit_start": [
+    949,
+    960,
+    971
+   ]
+  }
+ ],
+ "count": 388,
+ "timeline": {
+  "fps": 24,
+  "intro_hold": [
+   1,
+   36
+  ],
+  "shatter": [
+   36,
+   66
+  ],
+  "float_end": 90,
+  "flight": 26,
+  "assembled": 1008,
+  "hold_end": 1026,
+  "turn": [
+   1027,
+   1195
+  ],
+  "last": 1231
+ }
+}
